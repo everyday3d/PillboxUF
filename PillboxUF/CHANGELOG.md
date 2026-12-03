@@ -1,0 +1,16 @@
+# Changelog
+
+## 0.1.0
+
+First release.
+
+### New
+- Pill-shaped player, target and target of target frames with 3D or flat portraits and class coloured health bars.
+- Cast bar in the mana bar, mana tick spark, experience and rested strip, and a Zzz while gaining rested experience.
+- Buffs and debuffs with a clock sweep and tooltips. Right-click drops one of your buffs. Each frame can swap which side they sit on.
+- Big gold-ringed buffs on your target that you can dispel, click to cast (Priest, Shaman, Warlock, Hunter).
+- Compact party and raid frames with separate 10, 25 and 40-man layouts.
+- You pick what the border, centre and corners show: dispels, debuffs, aggro, raid marks, ready checks, leader, tank and healer.
+- Light red square on anyone with aggro, and fading for players out of range.
+- Drag frames where you want them, with a gray box showing where the raid will sit, and previews for 5, 10, 25 or 40 players.
+- Options with `/pillbox` or under Options > AddOns.
