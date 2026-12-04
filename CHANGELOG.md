@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.5.0
+
+A `/reload` is enough after updating.
+
+### New
+Two new options, both off until you tick them.
+- **Res on the way:** a dead player someone is already resurrecting says "res coming", with an icon on party and raid squares.
+- **Energy tick spark:** for rogues and cat druids, a spark on the energy bar that times your energy ticks.
+
 ## 0.4.0
 
 A `/reload` is enough after updating.

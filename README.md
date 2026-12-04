@@ -10,6 +10,8 @@ Heals being cast on a unit show as a pale green stretch past the end of its heal
 
 Under Extras in the options, off until you tick them: missing class buffs on party and raid squares, the target's cast bar, combo points, and a pet frame with a hunter pet's mood.
 
+Also off until you tick them: "res coming" on a dead player someone is already resurrecting, and an energy tick spark for rogues and cat druids.
+
 ## Install
 
 Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `AddOns\PillboxUF`, then restart the game.
