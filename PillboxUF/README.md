@@ -6,6 +6,8 @@ Rather keep the game's own party and raid frames? Untick "Use Pillbox's party an
 
 Heals being cast on a unit show as a pale green stretch past the end of its health bar. It can be switched off in the options.
 
+Under Extras in the options, off until you tick them: missing class buffs on party and raid squares, the target's cast bar, combo points, and a pet frame with a hunter pet's mood.
+
 ## Install
 
 Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `AddOns\PillboxUF`, then restart the game.
