@@ -6,7 +6,7 @@ Pill-shaped player, target and target of target frames, plus compact party and r
 
 Rather keep the game's own party and raid frames? Untick "Use Pillbox's party and raid frames" in the options and /reload. Hover over any option to see what it does.
 
-Heals being cast on a unit show as a pale green stretch past the end of its health bar. It can be switched off in the options.
+Heals being cast on a unit show as a pale green stretch past the end of its health bar, with a red mark at the right end when some of it will be overheal. It can be switched off in the options.
 
 Under Extras in the options, off until you tick them: missing class buffs on party and raid squares, the target's cast bar, combo points, and a pet frame with a hunter pet's mood.
 
@@ -24,7 +24,7 @@ Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `Add
 | `/pillbox lock` | Lock or unlock the frames for dragging |
 | `/pillbox test 25` | Preview a raid; `/pillbox test off` ends it |
 | `/pillbox reset` | Put the frames back where they started |
-| `/pillbox healtest` | Draw a sample incoming heal on your frame for ten seconds |
+| `/pillbox healtest` | Draw a sample incoming heal and overheal on your frame for ten seconds |
 | `/pillbox heals` | For half a minute, say what the game reports about heals on the way |
 
 Please report anything that looks wrong.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.0
+
+A `/reload` is enough after updating.
+
+### New
+- **Overheal mark:** when a heal on the way is bigger than the missing health, a red mark shows at the right end of the health bar, growing with the amount wasted. It comes with incoming heals.
+
 ## 0.5.1
 
 A `/reload` is enough after updating.
