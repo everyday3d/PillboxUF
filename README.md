@@ -24,6 +24,8 @@ Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `Add
 | `/pillbox lock` | Lock or unlock the frames for dragging |
 | `/pillbox test 25` | Preview a raid; `/pillbox test off` ends it |
 | `/pillbox reset` | Put the frames back where they started |
+| `/pillbox healtest` | Draw a sample incoming heal on your frame for ten seconds |
+| `/pillbox heals` | For half a minute, say what the game reports about heals on the way |
 
 Please report anything that looks wrong.
 

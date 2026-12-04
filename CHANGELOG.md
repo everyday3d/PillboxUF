@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.5.1
+
+A `/reload` is enough after updating.
+
+### Fixed
+- **Incoming heals now show.** The pale green stretch was being drawn underneath the health bar's background.
+
+### New
+- **`/pillbox heals`** says what the game reports about heals on the way, and **`/pillbox healtest`** draws a sample on your frame.
+
 ## 0.5.0
 
 A `/reload` is enough after updating.
