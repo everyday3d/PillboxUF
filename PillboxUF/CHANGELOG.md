@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.2.0
+
+A `/reload` is enough after updating.
+
+### New
+- **Keep the game's party and raid frames** if you like: untick "Use Pillbox's party and raid frames" in the options, then /reload.
+- Hover over any option to see what it does.
+
+### Changed
+- Bigger letters in the options window.
+- Bigger health numbers on the player and target frames.
+
 ## 0.1.0
 
 First release.

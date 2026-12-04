@@ -162,7 +162,8 @@ local function Drivers()
     local db = F.DB()
     local partyRule = "[group:raid] hide; [group:party] show; " .. (db.solo and "show" or "hide")
     local raidRule = "[group:raid] show; hide"
-    if testCount > 0 then partyRule, raidRule = "hide", "hide" end
+    -- a preview, or the game's own party and raid frames wanted instead
+    if testCount > 0 or db.group == false then partyRule, raidRule = "hide", "hide" end
     RegisterStateDriver(party, "visibility", partyRule)
     RegisterStateDriver(raid, "visibility", raidRule)
 end
@@ -200,7 +201,7 @@ end
 
 function Raid.Placer()
     local db = F.DB()
-    local show = not db.locked and F.OptionsOpen and F.OptionsOpen()
+    local show = db.group ~= false and not db.locked and F.OptionsOpen and F.OptionsOpen()
     if not show then if box then box:Hide() end return end
     local b = Box()
     local size = F.ActiveSize()
@@ -215,6 +216,7 @@ function Raid.Apply()
     if not anchor then return end
     if InCombat() then pending = true; return end
     pending = false
+    if F.DB().group == false then testCount = 0 end
     local cfg = F.Cfg(F.ActiveSize())
     anchor:ClearAllPoints()
     anchor:SetPoint("TOPLEFT", UIParent, "CENTER", cfg.x, cfg.y)
@@ -279,6 +281,7 @@ end
 
 function F.SetTest(n)
     if InCombat() then F.Print("the preview waits until combat is over"); return end
+    if (n or 0) > 0 and F.DB().group == false then F.Print("Pillbox's party and raid frames are switched off"); return end
     testCount = math.max(0, math.min(40, math.floor(n or 0)))
     if testCount > 0 then F.editing = F.Bracket(testCount) end
     Raid.Apply()
@@ -299,7 +302,8 @@ end
 -- The game's own party and raid frames
 --------------------------------------------------------------------------------
 local function HideGameFrames()
-    if not F.DB().hideGame or InCombat() or not RegisterStateDriver then return end
+    local db = F.DB()
+    if db.group == false or not db.hideGame or InCombat() or not RegisterStateDriver then return end
     for _, name in ipairs({ "PartyFrame", "CompactPartyFrame", "CompactRaidFrameContainer", "CompactRaidFrameManager",
                             "PartyMemberFrame1", "PartyMemberFrame2", "PartyMemberFrame3", "PartyMemberFrame4" }) do
         local f = _G[name]

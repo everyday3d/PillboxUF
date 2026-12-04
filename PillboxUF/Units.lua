@@ -604,6 +604,8 @@ local function Build(spec)
     f.name:SetWordWrap(false)
     if not spec.small then
         f.hpText = Text(f.health, far, -into * 18)
+        -- health is the number to read from across the room: bigger and outlined, the others stay small
+        pcall(f.hpText.SetFont, f.hpText, STANDARD_TEXT_FONT or "Fonts\\FRIZQT__.TTF", 18, "OUTLINE")
         f.mpText = Text(f.power, far, -into * 14)
         f.level = Text(f.power, near, into * (covered + 6), "GameFontNormalSmall")
     end

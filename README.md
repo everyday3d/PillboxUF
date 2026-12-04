@@ -4,6 +4,8 @@
 
 Pill-shaped player, target and target of target frames, plus compact party and raid frames with their own 10, 25 and 40-man layouts, for WoW Forever.
 
+Rather keep the game's own party and raid frames? Untick "Use Pillbox's party and raid frames" in the options and /reload. Hover over any option to see what it does.
+
 ## Install
 
 Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `AddOns\PillboxUF`, then restart the game.

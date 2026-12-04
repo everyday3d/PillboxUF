@@ -11,6 +11,21 @@ local ADDON, ns = ...
 local F = {}
 ns.F = F
 
+-- Inside Forever Lazy (ns.embedded) it is an option, off to start with, and keeps its own saved settings. The standalone
+-- addon, when installed, is the one that runs.
+F.embedded = ns.embedded == true
+local DBNAME = F.embedded and "ForeverLazyPillboxDB" or "PillboxUFDB"
+
+-- asked once, as the game logs me in: ticking or unticking the option takes a /reload
+function F.Wanted()
+    if not F.embedded then return true end
+    local loaded = (C_AddOns and C_AddOns.IsAddOnLoaded) or IsAddOnLoaded
+    if loaded and loaded("PillboxUF") then return false end
+    local host = ns.host and ns.host.addon
+    local db = host and host.GetDB and host.GetDB()
+    return db ~= nil and db.pillbox == true
+end
+
 local DEFAULTS = {
     -- each raid size keeps its own square size and place; a party uses the 10-man one
     -- horizontal: groups run down (false) or across (true)
@@ -19,7 +34,7 @@ local DEFAULTS = {
         [25] = { width = 72, height = 42, spacing = 3, horizontal = false, x = -300, y = 80 },
         [40] = { width = 64, height = 36, spacing = 3, horizontal = false, x = -300, y = 80 },
     },
-    mana = true, rangeFade = true, aggroTint = true, classColor = true, solo = false, hideGame = true, locked = false,
+    mana = true, rangeFade = true, aggroTint = true, classColor = true, solo = false, group = true, hideGame = true, locked = false,
     player = true, player3d = true, playerXP = true, playerBuffs = true, playerDebuffs = true, playerFlip = false, playerTick = true, playerResting = true, playerCast = true, hideGameCast = true, targetFlip = false, totFlip = false, totBuffs = true, totDebuffs = true, hideGamePlayer = true, playerX = -330, playerY = -140,
     target = true, targettarget = true, targetDebuffs = true, targetBuffs = true, targetDispel = true, hideGameTarget = true,
     targetX = 90, targetY = -140, totX = 340, totY = -152,
@@ -56,15 +71,16 @@ end
 
 function F.DB()
     if not F.db then
-        PillboxUFDB = PillboxUFDB or {}
-        SplitSizes(PillboxUFDB)
-        Fill(PillboxUFDB, DEFAULTS)
+        local saved = _G[DBNAME] or {}
+        _G[DBNAME] = saved
+        SplitSizes(saved)
+        Fill(saved, DEFAULTS)
         -- hiding the game's own frames became the default: switch it on once for settings saved before that
-        if not PillboxUFDB.hideDefaulted then
-            PillboxUFDB.hideGame, PillboxUFDB.hideGamePlayer, PillboxUFDB.hideGameTarget = true, true, true
-            PillboxUFDB.hideDefaulted = true
+        if not saved.hideDefaulted then
+            saved.hideGame, saved.hideGamePlayer, saved.hideGameTarget = true, true, true
+            saved.hideDefaulted = true
         end
-        F.db = PillboxUFDB
+        F.db = saved
     end
     return F.db
 end
@@ -157,6 +173,20 @@ end
 local listeners = {}
 local frame = CreateFrame("Frame")
 frame:SetScript("OnEvent", function(_, event, ...)
+    -- switched off, nothing at all happens: no frames, no hidden game frames, no commands
+    if F.embedded then
+        if F.running == nil and (event == "PLAYER_LOGIN" or event == "PLAYER_ENTERING_WORLD") then
+            -- Forever Lazy reads its settings as I log in: should it not have yet, ask again as the world comes up
+            local host = ns.host and ns.host.addon
+            if host and host.GetDB and host.GetDB() then
+                F.running = F.Wanted()
+                if F.running and event ~= "PLAYER_LOGIN" then
+                    for _, fn in ipairs(listeners.PLAYER_LOGIN or {}) do fn("PLAYER_LOGIN") end
+                end
+            end
+        end
+        if not F.running then return end
+    end
     for _, fn in ipairs(listeners[event] or {}) do fn(event, ...) end
 end)
 
@@ -216,10 +246,7 @@ local function Check()
     else F.Print("debuff kind: " .. (Hidden(a.dispelName) and "HIDDEN from addons" or tostring(a.dispelName))) end
 end
 
-SLASH_PILLBOXUF1 = "/pillbox"
-SLASH_PILLBOXUF2 = "/pbuf"
-SlashCmdList = SlashCmdList or {}
-SlashCmdList.PILLBOXUF = function(text)
+local function Command(text)
     local cmd, rest = (text or ""):lower():match("^%s*(%S*)%s*(.-)%s*$")
     local db = F.DB()
     if cmd == "test" then
@@ -238,3 +265,11 @@ SlashCmdList.PILLBOXUF = function(text)
         F.ToggleOptions()
     end
 end
+
+local function AddCommands()
+    SLASH_PILLBOXUF1 = "/pillbox"
+    SLASH_PILLBOXUF2 = "/pbuf"
+    SlashCmdList = SlashCmdList or {}
+    SlashCmdList.PILLBOXUF = Command
+end
+if F.embedded then F.On("PLAYER_LOGIN", AddCommands) else AddCommands() end
