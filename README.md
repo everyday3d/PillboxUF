@@ -6,6 +6,8 @@ Pill-shaped player, target and target of target frames, plus compact party and r
 
 Rather keep the game's own party and raid frames? Untick "Use Pillbox's party and raid frames" in the options and /reload. Hover over any option to see what it does.
 
+Heals being cast on a unit show as a pale green stretch past the end of its health bar. It can be switched off in the options.
+
 ## Install
 
 Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `AddOns\PillboxUF`, then restart the game.

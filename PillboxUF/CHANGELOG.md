@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+
+A `/reload` is enough after updating.
+
+### New
+- **Incoming heals.** A pale green stretch past the end of a health bar shows the heals being cast on that unit, yours and everyone else's. It is on every Pillbox frame. Untick "Show heals on the way" in the options if you would rather not see it.
+
 ## 0.2.0
 
 A `/reload` is enough after updating.
