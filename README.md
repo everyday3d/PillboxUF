@@ -6,6 +6,12 @@ Pill-shaped player, target and target of target frames, plus compact party and r
 
 Rather keep the game's own party and raid frames? Untick "Use Pillbox's party and raid frames" in the options and /reload. Hover over any option to see what it does.
 
+Skins for the unit frames: Classic, Liquid capsule, Royal gryphon, Dragonfire, Tavern oak, Frostbound and Arcane. Pick one with the Skin button in the options.
+
+A ready check puts a big tick or cross over each whole frame.
+
+The 3D portraits are lively: they talk, laugh and nod, roar as a fight starts, cheer when you level and lie down when dead. It can be switched off in the options.
+
 Raid marks (skull, cross and the rest) show on top of the portrait on your frame, target, target of target and pet.
 
 Heals being cast on a unit show as a pale green stretch past the end of its health bar, with a red mark at the right end when some of it will be overheal. It can be switched off in the options.
@@ -23,6 +29,7 @@ Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `Add
 | Command | What it does |
 | --- | --- |
 | `/pillbox` or `/pbuf` | Open or close the options (also under Options > AddOns) |
+| `/pillbox skin royal` | Change the unit frame skin |
 | `/pillbox lock` | Lock or unlock the frames for dragging |
 | `/pillbox test 25` | Preview a raid; `/pillbox test off` ends it |
 | `/pillbox reset` | Put the frames back where they started |

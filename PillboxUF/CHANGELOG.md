@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.0
+
+Full restart needed after updating.
+
+### New
+- **Skins for the unit frames:** Liquid capsule, Royal gryphon, Dragonfire, Tavern oak, Frostbound and Arcane. Pick one with the Skin button in the options or `/pillbox skin`. Classic is still the one you start with.
+- **Ready checks cover the whole frame** with a big tick or cross, so you can see it at a glance.
+- **Lively 3D portraits:** the faces talk, laugh and nod, roar as a fight starts, cheer when you level and lie down when dead. On to start with.
+
 ## 0.6.1
 
 A `/reload` is enough after updating.
