@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.6.1
+
+A `/reload` is enough after updating.
+
+### Fixed
+- **Raid marks now show** on your frame, your target, target of target and pet, on top of the portrait.
+
 ## 0.6.0
 
 A `/reload` is enough after updating.
