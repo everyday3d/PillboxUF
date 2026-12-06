@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.2
+
+### Fixed
+- **Errors in combat:** hiding the game's cast bar and combo points, and closing the settings with Escape, no longer leave the game's code tainted.
+
 ## 0.7.1
 
 Fully restart the game after updating (this version adds a new file).
