@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.3
+
+### New
+- **Flight in the mana bar:** on a flight path your mana bar fills as the ride goes, with the place you are flying to and the time left on it. Point at it for the details. The first time you fly a route it is timed, and the bar glows and counts up; after that it fills. Untick it with "Flight in the mana bar" in the settings.
+
+### Changed
+- **Aggro:** a square with aggro now gets a light red outline instead of a light red fill, so the square stays clear.
+
 ## 0.7.2
 
 ### Fixed
