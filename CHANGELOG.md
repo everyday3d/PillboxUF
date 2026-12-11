@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.7.4
+
+### Changed
+- **Flight bar:** it is now twelve glowing cells in green on a dark backing, lighting one by one as the ride goes with the next one pulsing. On a route not flown before, one bright cell sweeps to and fro while the time counts up. The words on it have a dark outline so they read clearly.
+
 ## 0.7.3
 
 ### New
