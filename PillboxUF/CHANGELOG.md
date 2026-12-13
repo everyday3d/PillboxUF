@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.7.5
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- **`/pillbox debug`:** prints your version and any errors from the addon since you logged in, ready to screenshot for a bug report.
+
 ## 0.7.4
 
 ### Changed

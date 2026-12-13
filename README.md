@@ -38,6 +38,10 @@ Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `Add
 
 Please report anything that looks wrong.
 
+## Something not working?
+
+Type `/pillbox debug` in chat. It prints your version and any errors from this addon since you logged in. Do the thing that goes wrong, then type it. Screenshot the lines and send them with your report.
+
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
