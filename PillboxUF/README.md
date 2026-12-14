@@ -16,6 +16,8 @@ Heals being cast on a unit show as a pale green stretch past the end of its heal
 
 Under Extras in the options, off until you tick them: missing class buffs on party and raid squares, the target's cast bar, combo points, and a pet frame with a hunter pet's mood.
 
+Melee can tick a swing timer: a bar that fills between auto attacks, with a second one for an off hand. Drag it where you like.
+
 Also off until you tick them: "res coming" on a dead player someone is already resurrecting, and an energy tick spark for rogues and cat druids.
 
 ## Install
@@ -28,6 +30,7 @@ Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `Add
 | --- | --- |
 | `/pillbox` or `/pbuf` | Open or close the options (also under Options > AddOns) |
 | `/pillbox skin royal` | Change the unit frame skin |
+| `/pillbox swing` | Turn the melee swing timer on or off |
 | `/pillbox lock` | Lock or unlock the frames for dragging |
 | `/pillbox test 25` | Preview a raid; `/pillbox test off` ends it |
 | `/pillbox reset` | Put the frames back where they started |

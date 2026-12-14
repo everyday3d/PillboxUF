@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.8.0
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- **Swing timer for melee:** a bar that fills between your auto attacks, with a second one for an off hand. Off until you tick "Swing timer (melee)" under Extras, or type `/pillbox swing`. It shows while you are swinging, and you can drag it where you like. The game has a swing timer of its own: switch that off if you see two.
+
 ## 0.7.5
 
 Fully restart the game after updating (this version adds a new file).
