@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.0
+
+### New
+- **Mana call-out:** in a five man party, your group is told when a fight leaves you low on mana or you sit to drink, and told to go once you are back to 90%. Off until ticked in the options (or `/pillbox mana`); pick the level on the button beside it.
+
 ## 0.8.0
 
 Fully restart the game after updating (this version adds a new file).
