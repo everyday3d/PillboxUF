@@ -43,7 +43,7 @@ local DEFAULTS = {
     -- the extras, off to start with
     swing = false, swingX = -100, swingY = -205,
     manaCall = false, manaCallAt = 60,
-    missingBuffs = false, targetCast = false, combo = false, pet = false, resComing = false, energyTick = false,
+    missingBuffs = false, targetCast = false, interrupt = false, combo = false, pet = false, resComing = false, energyTick = false,
     petBuffs = true, petDebuffs = true, petFlip = false, petX = -330, petY = -232, hideGamePet = true,
     spots = { border = "dispel", center = "debuff", topleft = "aggro", topright = "mark", bottomleft = "leader", bottomright = "ready" },
 }
@@ -449,9 +449,13 @@ local function Command(text)
         db.swing = not db.swing
         if F.Swing then F.Swing.Preview() end
         if not db.swing then F.Print("swing timer off") end
+    elseif cmd == "mana" and rest == "why" and F.Mana then
+        F.Mana.Why()
+    elseif cmd == "mana" and rest == "test" and F.Mana then
+        F.Mana.Test()
     elseif cmd == "mana" then
         db.manaCall = not db.manaCall
-        F.Print(db.manaCall and ("mana call-out on: your party is told when you are below " .. (db.manaCallAt or 60) .. "%") or "mana call-out off")
+        F.Print(db.manaCall and "mana call-out on: your party is told when you drink or run short of mana. /pillbox mana why shows the measure." or "mana call-out off")
     elseif cmd == "check" then
         Check()
     elseif cmd == "heals" then

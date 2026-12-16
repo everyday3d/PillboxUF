@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Pillbox UF
 ## Notes: Pill unit frames and small grid raid frames. You pick what each corner, the centre and the border show. /pillbox
-## Version: 0.9.0
-## X-Whats-New: 0.9.0 | Mana call-out: your party is told when you're low on mana, and when you're ready. Tick it in /pillbox.
+## Version: 0.10.0
+## X-Whats-New: 0.10.0 | Your interrupt on the target's cast bar: tick it in /pillbox. | The mana call-out works now: pick the spell in /pillbox.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\PillboxUF\media\icon.tga
@@ -14,6 +14,7 @@ UpdateCheck.lua
 Face.lua
 Raid.lua
 Units.lua
+Kick.lua
 Swing.lua
 Mana.lua
 Options.lua

@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.10.0
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- Your interrupt on the target's cast bar: your class's spell shows beside the bar when the cast can be stopped, with its cooldown. Off until you tick it, along with the target's cast bar.
+- Mana call-out: pick the spell "low" is measured by, with the button under the tick box.
+- `/pillbox mana why` and `/pillbox mana test` open a window that shows what the call-out sees.
+
+### Fixed
+- The mana call-out stayed quiet, because the game keeps your mana number from addons. It now goes by whether you can still afford your class's big heal, or the spell you pick. It says when you drink, and when you are done.
+
 ## 0.9.0
 
 ### New

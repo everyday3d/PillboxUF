@@ -16,7 +16,7 @@ Raid marks (skull, cross and the rest) show on top of the portrait on your frame
 
 Heals being cast on a unit show as a pale green stretch past the end of its health bar, with a red mark at the right end when some of it will be overheal. It can be switched off in the options.
 
-Under Extras in the options, off until you tick them: missing class buffs on party and raid squares, the target's cast bar, combo points, and a pet frame with a hunter pet's mood.
+Under Extras in the options, off until you tick them: missing class buffs on party and raid squares, the target's cast bar, combo points, and a pet frame with a hunter pet's mood. Also your interrupt beside the target's cast bar when the cast can be stopped, and a mana call-out that tells a five man party when you drink or are short of mana.
 
 Melee can tick a swing timer: a bar that fills between auto attacks, with a second one for an off hand. Drag it where you like.
 
