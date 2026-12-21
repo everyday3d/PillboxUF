@@ -4,7 +4,7 @@ Pill-shaped player, target and target of target frames, plus compact party and r
 
 Rather keep the game's own party and raid frames? Untick "Use Pillbox's party and raid frames" in the options and /reload. Hover over any option to see what it does.
 
-Skins for the unit frames: Classic, Liquid capsule, Royal gryphon, Dragonfire, Tavern oak, Frostbound and Arcane. Pick one with the Skin button in the options.
+Skins for the unit frames: Classic, Liquid capsule, Royal gryphon, Dragonfire, Tavern oak, Frostbound, Arcane and Glass. Pick one with the Skin button in the options.
 
 A ready check puts a big tick or cross over each whole frame.
 

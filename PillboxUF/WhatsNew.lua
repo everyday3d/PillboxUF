@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.11.0", changes = {
+        "Fully restart the game after updating (this version adds new files).",
+        "A Glass skin for the unit frames: a dark frosted panel with a thin teal rim and glow, a soft shine across the top and a matching ring round the portrait. Pick it with the Skin button in the options, or /pillbox skin glass.",
+    } },
     { version = "0.10.1", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /pillbox new.",
@@ -30,8 +34,5 @@ ns.NewsData = {
     { version = "0.7.3", changes = {
         "Flight in the mana bar: on a flight path your mana bar fills as the ride goes, with the place you are flying to and the time left on it. Point at it for the details. The first time you fly a route it is timed, and the bar glows and counts up; after that it fills. Untick it with \"Flight in the mana bar\" in the settings.",
         "Aggro: a square with aggro now gets a light red outline instead of a light red fill, so the square stays clear.",
-    } },
-    { version = "0.7.2", changes = {
-        "Errors in combat: hiding the game's cast bar and combo points, and closing the settings with Escape, no longer leave the game's code tainted.",
     } },
 }

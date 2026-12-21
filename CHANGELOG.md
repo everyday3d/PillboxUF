@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.11.0
+
+Fully restart the game after updating (this version adds new files).
+
+### New
+- A Glass skin for the unit frames: a dark frosted panel with a thin teal rim and glow, a soft shine across the top and a matching ring round the portrait. Pick it with the Skin button in the options, or `/pillbox skin glass`.
+
 ## 0.10.1
 
 Fully restart the game after updating (this version adds a new file).

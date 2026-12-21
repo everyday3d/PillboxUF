@@ -53,7 +53,7 @@ F.DEFAULTS = DEFAULTS
 F.SKINS = {
     { key = "classic", name = "Classic" }, { key = "capsule", name = "Liquid capsule" }, { key = "royal", name = "Royal gryphon" },
     { key = "dragon", name = "Dragonfire" }, { key = "tavern", name = "Tavern oak" }, { key = "frost", name = "Frostbound" },
-    { key = "arcane", name = "Arcane" },
+    { key = "arcane", name = "Arcane" }, { key = "glass", name = "Glass" },
 }
 local function SkinAt(key)
     for i, s in ipairs(F.SKINS) do if s.key == key then return i end end
