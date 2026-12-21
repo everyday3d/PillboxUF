@@ -1,6 +1,14 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.12.0", changes = {
+        "Fully restart the game after updating (this version adds a new file).",
+        "The options are in three tabs now (Party and raid, Unit frames, Extras), so they are not crowded.",
+        "The skin is picked from a list with a preview: point at a name to see that skin on the player frame, click to choose it.",
+        "Experience as a ring round the player's portrait (an option under Player frame): experience in purple, rested in blue, so the bars get the room the strip used.",
+        "/pb opens the options too, like /pillbox and /pbuf.",
+        "The experience strip is thicker and brighter, on a dark track, so it is easier to see.",
+    } },
     { version = "0.11.0", changes = {
         "Fully restart the game after updating (this version adds new files).",
         "A Glass skin for the unit frames: a dark frosted panel with a thin teal rim and glow, a soft shine across the top and a matching ring round the portrait. Pick it with the Skin button in the options, or /pillbox skin glass.",
@@ -30,9 +38,5 @@ ns.NewsData = {
     } },
     { version = "0.7.4", changes = {
         "Flight bar: it is now twelve glowing cells in green on a dark backing, lighting one by one as the ride goes with the next one pulsing. On a route not flown before, one bright cell sweeps to and fro while the time counts up. The words on it have a dark outline so they read clearly.",
-    } },
-    { version = "0.7.3", changes = {
-        "Flight in the mana bar: on a flight path your mana bar fills as the ride goes, with the place you are flying to and the time left on it. Point at it for the details. The first time you fly a route it is timed, and the bar glows and counts up; after that it fills. Untick it with \"Flight in the mana bar\" in the settings.",
-        "Aggro: a square with aggro now gets a light red outline instead of a light red fill, so the square stays clear.",
     } },
 }

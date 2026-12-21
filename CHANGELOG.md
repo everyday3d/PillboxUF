@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.12.0
+
+Fully restart the game after updating (this version adds a new file).
+
+### New
+- The options are in three tabs now (Party and raid, Unit frames, Extras), so they are not crowded.
+- The skin is picked from a list with a preview: point at a name to see that skin on the player frame, click to choose it.
+- Experience as a ring round the player's portrait (an option under Player frame): experience in purple, rested in blue, so the bars get the room the strip used.
+- `/pb` opens the options too, like `/pillbox` and `/pbuf`.
+
+### Changed
+- The experience strip is thicker and brighter, on a dark track, so it is easier to see.
+
 ## 0.11.0
 
 Fully restart the game after updating (this version adds new files).

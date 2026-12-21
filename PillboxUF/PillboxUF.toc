@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Pillbox UF
 ## Notes: Pill unit frames and small grid raid frames. You pick what each corner, the centre and the border show. /pillbox
-## Version: 0.11.0
-## X-Whats-New: 0.11.0 | A Glass skin for the unit frames. Restart the game.
+## Version: 0.12.0
+## X-Whats-New: 0.12.0 | Tabbed options, a skin list with preview, an experience ring. Restart the game.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\PillboxUF\media\icon.tga

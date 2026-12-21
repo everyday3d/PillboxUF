@@ -286,6 +286,19 @@ local function Resting(f)
     f.zzz:SetShown(show and true or false)
 end
 
+-- fill the xp ring to a fraction (0 to 1): the cooldown clock swept that far, however long it is left to run
+local RING_SPAN = 1000000
+local function RingTo(cd, frac)
+    if frac and frac > 0 then
+        cd:SetCooldown((GetTime and GetTime() or 0) - math.min(frac, 0.999) * RING_SPAN, RING_SPAN)
+        if cd.Pause then cd:Pause() end
+        cd:Show()
+    else
+        if cd.Clear then cd:Clear() end
+        cd:Hide()
+    end
+end
+
 local function Experience(f)
     if not f.xp then return end
     local xp, top = Get(UnitXP, "player"), Get(UnitXPMax, "player")
@@ -293,11 +306,20 @@ local function Experience(f)
     local cap = Plain(GetMaxPlayerLevel)
     local maxed = level and cap and level >= cap
     local show = F.DB().playerXP ~= false and Has(xp) and Has(top) and not maxed
-    f.xp:SetShown(show and true or false)
-    f.power:SetHeight(show and f.spec.powerH or f.spec.powerH + 5)     -- the mana bar takes the strip's room when there is none
+    local ring = F.DB().playerXPRing == true and f.xpRing
+    local strip = show and not ring
+    f.xp:SetShown(strip and true or false)
+    f.power:SetHeight(strip and f.spec.powerH or f.spec.powerH + 5)     -- the mana bar takes the strip's room when there is none
+    if f.xpRing then f.xpRing:SetShown((show and ring) and true or false) end
     if not show then return end
-    Fill(f.xp, xp, top)
     local reach = F.RestedReach(xp, Get(GetXPExhaustion), top)
+    if ring then
+        local frac = (type(xp) == "number" and type(top) == "number" and top > 0) and (xp / top) or 0
+        RingTo(f.xpRing.rested, reach and (reach / top) or 0)
+        RingTo(f.xpRing.fill, frac)
+        return
+    end
+    Fill(f.xp, xp, top)
     Fill(f.xp.rested, reach or 0, reach and top or 1)
 end
 
@@ -943,14 +965,15 @@ local function Build(spec)
     f.power = Bar(body, shape, spec.bodyW, spec.powerH)
     f.power:SetPoint("TOPLEFT", f.health, "BOTTOMLEFT", 0, -1)
     if spec.xp then
-        f.xp = Bar(body, shape, spec.bodyW, 4)
+        f.xp = Bar(body, shape, spec.bodyW, 5)
         f.xp:SetPoint("BOTTOMLEFT", body, "BOTTOMLEFT")
-        f.xp:SetStatusBarColor(0.55, 0.3, 0.82)
+        f.xp.back:SetColorTexture(0.02, 0.02, 0.04, 1)      -- a dark track, so the purple stands out
+        f.xp:SetStatusBarColor(0.78, 0.45, 1)
         -- rested reaches further than the experience, drawn behind it
         f.xp.rested = CreateFrame("StatusBar", nil, f.xp)
         f.xp.rested:SetStatusBarTexture(WHITE)
         f.xp.rested:SetAllPoints()
-        f.xp.rested:SetStatusBarColor(0.25, 0.49, 0.86, 0.45)
+        f.xp.rested:SetStatusBarColor(0.3, 0.7, 1, 0.8)
         Mask(f.xp.rested, f.xp.rested:GetStatusBarTexture(), shape, body)
     end
 
@@ -960,6 +983,33 @@ local function Build(spec)
     face:SetPoint(spec.right and "TOPRIGHT" or "TOPLEFT")
     face:SetFrameLevel(f:GetFrameLevel() + 6)
     f.face = face
+    if spec.xp then
+        -- the experience as a ring round the portrait (an option): a dark track, rested behind, experience in front
+        local xr = CreateFrame("Frame", nil, f)
+        xr:SetPoint("CENTER", face, "CENTER")
+        xr:SetSize(spec.height + 12, spec.height + 12)
+        xr:SetFrameLevel(f:GetFrameLevel() + 7)
+        local track = xr:CreateTexture(nil, "BACKGROUND")
+        track:SetAllPoints()
+        track:SetTexture(MEDIA .. "xp_ring.tga")
+        track:SetVertexColor(0.02, 0.02, 0.04, 0.9)
+        local function Clock(r, g, b, a)
+            local cd = CreateFrame("Cooldown", nil, xr, "CooldownFrameTemplate")
+            cd:SetAllPoints()
+            cd:SetSwipeTexture(MEDIA .. "xp_ring.tga")
+            cd:SetSwipeColor(r, g, b, a)
+            cd:SetDrawEdge(false); cd:SetDrawBling(false)
+            cd:SetReverse(true)
+            cd:SetHideCountdownNumbers(true)
+            cd.noCooldownCount = true
+            cd:Hide()
+            return cd
+        end
+        xr.rested = Clock(0.3, 0.7, 1, 0.8)
+        xr.fill = Clock(0.78, 0.45, 1, 1)
+        xr:Hide()
+        f.xpRing = xr
+    end
     Disc(face, "BACKGROUND", spec.height, RIM[1], RIM[2], RIM[3]):SetPoint("CENTER")
     Disc(face, "BORDER", spec.height - 4, 0.14, 0.14, 0.18):SetPoint("CENTER")
     f.flat = face:CreateTexture(nil, "ARTWORK")

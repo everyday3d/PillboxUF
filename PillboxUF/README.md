@@ -28,7 +28,7 @@ Unzip into `World of Warcraft\_forever_\Interface\AddOns`, so that you have `Add
 
 | Command | What it does |
 | --- | --- |
-| `/pillbox` or `/pbuf` | Open or close the options (also under Options > AddOns) |
+| `/pillbox`, `/pbuf` or `/pb` | Open or close the options (also under Options > AddOns) |
 | `/pillbox skin royal` | Change the unit frame skin |
 | `/pillbox swing` | Turn the melee swing timer on or off |
 | `/pillbox lock` | Lock or unlock the frames for dragging |
