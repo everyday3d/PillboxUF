@@ -1,6 +1,13 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.13.0", changes = {
+        "Fully restart the game after updating (this version adds new files).",
+        "Focus frame: a small frame for your focus, with its buffs and debuffs. It takes the place of the game's (untick it under Extras to get that back).",
+        "Elite, rare and boss targets get a crest and rim: gold, silver, or red iron with a skull. It can be turned off.",
+        "Hover the experience bar or ring for the details, including what your finished quests would give.",
+        "The Bonus XP effect shows on the player frame with the time left.",
+    } },
     { version = "0.12.0", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "The options are in three tabs now (Party and raid, Unit frames, Extras), so they are not crowded.",
@@ -35,8 +42,5 @@ ns.NewsData = {
     { version = "0.7.5", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "/pillbox debug: prints your version and any errors from the addon since you logged in, ready to screenshot for a bug report.",
-    } },
-    { version = "0.7.4", changes = {
-        "Flight bar: it is now twelve glowing cells in green on a dark backing, lighting one by one as the ride goes with the next one pulsing. On a route not flown before, one bright cell sweeps to and fro while the time counts up. The words on it have a dark outline so they read clearly.",
     } },
 }

@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.13.0
+
+Fully restart the game after updating (this version adds new files).
+
+### New
+- Focus frame: a small frame for your focus, with its buffs and debuffs. It takes the place of the game's (untick it under Extras to get that back).
+- Elite, rare and boss targets get a crest and rim: gold, silver, or red iron with a skull. It can be turned off.
+- Hover the experience bar or ring for the details, including what your finished quests would give.
+- The Bonus XP effect shows on the player frame with the time left.
+
 ## 0.12.0
 
 Fully restart the game after updating (this version adds a new file).
