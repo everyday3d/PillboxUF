@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.13.1", changes = {
+        "A long name on the player or target frame no longer runs into the health number.",
+    } },
     { version = "0.13.0", changes = {
         "Fully restart the game after updating (this version adds new files).",
         "Focus frame: a small frame for your focus, with its buffs and debuffs. It takes the place of the game's (untick it under Extras to get that back).",
@@ -38,9 +41,5 @@ ns.NewsData = {
     { version = "0.8.0", changes = {
         "Fully restart the game after updating (this version adds a new file).",
         "Swing timer for melee: a bar that fills between your auto attacks, with a second one for an off hand. Off until you tick \"Swing timer (melee)\" under Extras, or type /pillbox swing. It shows while you are swinging, and you can drag it where you like. The game has a swing timer of its own: switch that off if you see two.",
-    } },
-    { version = "0.7.5", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "/pillbox debug: prints your version and any errors from the addon since you logged in, ready to screenshot for a bug report.",
     } },
 }

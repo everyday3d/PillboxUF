@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.13.1
+
+### Fixed
+- A long name on the player or target frame no longer runs into the health number.
+
 ## 0.13.0
 
 Fully restart the game after updating (this version adds new files).
