@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.14.0
+
+### Changed
+- The settings screen is rebuilt: a title band, wider spot buttons around the sample square, and switches in two columns for party and raid, unit frames and extras.
+- Fully quit and restart the game after updating (there is a new file).
+
 ## 0.13.1
 
 ### Fixed

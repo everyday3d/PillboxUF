@@ -1,8 +1,8 @@
 ## Interface: 16001
 ## Title: Pillbox UF
 ## Notes: Pill unit frames and small grid raid frames. You pick what each corner, the centre and the border show. /pillbox
-## Version: 0.13.1
-## X-Whats-New: 0.13.1 | Long names no longer run into the health number.
+## Version: 0.14.0
+## X-Whats-New: 0.14.0 | A rebuilt settings screen. Restart the game.
 ## Author: everyday3d
 ## License: GPL-3.0-or-later
 ## IconTexture: Interface\AddOns\PillboxUF\media\icon.tga
@@ -18,4 +18,5 @@ Units.lua
 Kick.lua
 Swing.lua
 Mana.lua
+OptionsKit.lua
 Options.lua

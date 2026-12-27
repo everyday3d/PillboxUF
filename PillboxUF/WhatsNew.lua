@@ -1,6 +1,10 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.14.0", changes = {
+        "The settings screen is rebuilt: a title band, wider spot buttons around the sample square, and switches in two columns for party and raid, unit frames and extras.",
+        "Fully quit and restart the game after updating (there is a new file).",
+    } },
     { version = "0.13.1", changes = {
         "A long name on the player or target frame no longer runs into the health number.",
     } },
@@ -37,9 +41,5 @@ ns.NewsData = {
     } },
     { version = "0.9.0", changes = {
         "Mana call-out: in a five man party, your group is told when a fight leaves you low on mana or you sit to drink, and told to go once you are back to 90%. Off until ticked in the options (or /pillbox mana); pick the level on the button beside it.",
-    } },
-    { version = "0.8.0", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "Swing timer for melee: a bar that fills between your auto attacks, with a second one for an off hand. Off until you tick \"Swing timer (melee)\" under Extras, or type /pillbox swing. It shows while you are swinging, and you can drag it where you like. The game has a swing timer of its own: switch that off if you see two.",
     } },
 }
