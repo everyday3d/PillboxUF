@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.17.0
+
+Fully quit and restart the game after updating (there are new files).
+
+### New
+- Breath, fatigue and feign death get their own bars with moving art. Drag them where you like.
+- Flights get a sky bar, coloured for the city you are flying to.
+- Bubbles drift up your mana, embers rise in rage and sparks crackle on energy.
+- Switches to turn the new bar art off.
+
 ## 0.16.0
 
 Fully quit and restart the game after updating (there are new files).

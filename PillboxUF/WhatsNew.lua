@@ -1,6 +1,13 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.17.0", changes = {
+        "Fully quit and restart the game after updating (there are new files).",
+        "Breath, fatigue and feign death get their own bars with moving art. Drag them where you like.",
+        "Flights get a sky bar, coloured for the city you are flying to.",
+        "Bubbles drift up your mana, embers rise in rage and sparks crackle on energy.",
+        "Switches to turn the new bar art off.",
+    } },
     { version = "0.16.0", changes = {
         "Fully quit and restart the game after updating (there are new files).",
         "A themed cast bar over your mana bar: taller, with moving art, a bright leading edge, and the spell's name and time on top.",
@@ -41,10 +48,5 @@ ns.NewsData = {
     { version = "0.11.0", changes = {
         "Fully restart the game after updating (this version adds new files).",
         "A Glass skin for the unit frames: a dark frosted panel with a thin teal rim and glow, a soft shine across the top and a matching ring round the portrait. Pick it with the Skin button in the options, or /pillbox skin glass.",
-    } },
-    { version = "0.10.1", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /pillbox new.",
-        "A shout out to the guild Leave it to Cleaver.",
     } },
 }
