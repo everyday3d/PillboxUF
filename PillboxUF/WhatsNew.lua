@@ -1,6 +1,14 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.15.0", changes = {
+        "Dispel buttons on the party and raid frames, working in combat, with an optional key.",
+        "Main tank frames, a threat line and a tank mode that shows who pulled a mob off you.",
+        "A list of enemy casts to interrupt first, with a warning on the icon (/pb kick).",
+        "A green arrow on your portrait when your finished quests are enough to level.",
+        "On your frame and the party and raid squares, Ctrl + right-click dispels and plain right-click opens the menu.",
+        "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
+    } },
     { version = "0.14.0", changes = {
         "The settings screen is rebuilt: a title band, wider spot buttons around the sample square, and switches in two columns for party and raid, unit frames and extras.",
         "Fully quit and restart the game after updating (there is a new file).",
@@ -38,8 +46,5 @@ ns.NewsData = {
         "Mana call-out: pick the spell \"low\" is measured by, with the button under the tick box.",
         "/pillbox mana why and /pillbox mana test open a window that shows what the call-out sees.",
         "The mana call-out stayed quiet, because the game keeps your mana number from addons. It now goes by whether you can still afford your class's big heal, or the spell you pick. It says when you drink, and when you are done.",
-    } },
-    { version = "0.9.0", changes = {
-        "Mana call-out: in a five man party, your group is told when a fight leaves you low on mana or you sit to drink, and told to go once you are back to 90%. Off until ticked in the options (or /pillbox mana); pick the level on the button beside it.",
     } },
 }

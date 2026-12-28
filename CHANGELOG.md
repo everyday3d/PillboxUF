@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.15.0
+
+### New
+- Dispel buttons on the party and raid frames, working in combat, with an optional key.
+- Main tank frames, a threat line and a tank mode that shows who pulled a mob off you.
+- A list of enemy casts to interrupt first, with a warning on the icon (/pb kick).
+- A green arrow on your portrait when your finished quests are enough to level.
+
+### Changed
+- On your frame and the party and raid squares, Ctrl + right-click dispels and plain right-click opens the menu.
+- Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.
+
 ## 0.14.0
 
 ### Changed
