@@ -46,3 +46,9 @@ Type `/pillbox debug` in chat. It prints your version and any errors from this a
 ## License
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
+
+## Get BoxerUI
+
+[![BoxerUI: the all-in-one UI](https://raw.githubusercontent.com/everyday3d/BoxerUI/main/art/header.png)](https://www.curseforge.com/wow/addons/boxerui)
+
+**[BoxerUI](https://www.curseforge.com/wow/addons/boxerui)** is our all-in-one UI: one download, one glass look, one very good boxer.
