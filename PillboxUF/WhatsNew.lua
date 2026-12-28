@@ -1,6 +1,13 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.16.0", changes = {
+        "Fully quit and restart the game after updating (there are new files).",
+        "A themed cast bar over your mana bar: taller, with moving art, a bright leading edge, and the spell's name and time on top.",
+        "Every spell you cast or channel has its own look, for all nine classes. Anything not listed wears your talent spec's look.",
+        "Drag it off your frame (options open, frames unlocked) to have it on its own, bigger, with the spell's icon.",
+        "Switches to turn it off and get the plain bar back.",
+    } },
     { version = "0.15.0", changes = {
         "Dispel buttons on the party and raid frames, working in combat, with an optional key.",
         "Main tank frames, a threat line and a tank mode that shows who pulled a mob off you.",
@@ -39,12 +46,5 @@ ns.NewsData = {
         "Fully restart the game after updating (this version adds a new file).",
         "One What's new window for all of my addons. After an update it opens by itself and lists every addon you have installed, each with its logo. Open it any time with /pillbox new.",
         "A shout out to the guild Leave it to Cleaver.",
-    } },
-    { version = "0.10.0", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "Your interrupt on the target's cast bar: your class's spell shows beside the bar when the cast can be stopped, with its cooldown. Off until you tick it, along with the target's cast bar.",
-        "Mana call-out: pick the spell \"low\" is measured by, with the button under the tick box.",
-        "/pillbox mana why and /pillbox mana test open a window that shows what the call-out sees.",
-        "The mana call-out stayed quiet, because the game keeps your mana number from addons. It now goes by whether you can still afford your class's big heal, or the spell you pick. It says when you drink, and when you are done.",
     } },
 }
