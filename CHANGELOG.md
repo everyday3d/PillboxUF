@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.17.1
+
+### Fixed
+- Cast bar art is no longer cut off at the top and bottom, on every spell. The bar is a little taller.
+
 ## 0.17.0
 
 Fully quit and restart the game after updating (there are new files).

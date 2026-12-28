@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.17.1", changes = {
+        "Cast bar art is no longer cut off at the top and bottom, on every spell. The bar is a little taller.",
+    } },
     { version = "0.17.0", changes = {
         "Fully quit and restart the game after updating (there are new files).",
         "Breath, fatigue and feign death get their own bars with moving art. Drag them where you like.",
@@ -44,9 +47,5 @@ ns.NewsData = {
         "Experience as a ring round the player's portrait (an option under Player frame): experience in purple, rested in blue, so the bars get the room the strip used.",
         "/pb opens the options too, like /pillbox and /pbuf.",
         "The experience strip is thicker and brighter, on a dark track, so it is easier to see.",
-    } },
-    { version = "0.11.0", changes = {
-        "Fully restart the game after updating (this version adds new files).",
-        "A Glass skin for the unit frames: a dark frosted panel with a thin teal rim and glow, a soft shine across the top and a matching ring round the portrait. Pick it with the Skin button in the options, or /pillbox skin glass.",
     } },
 }
