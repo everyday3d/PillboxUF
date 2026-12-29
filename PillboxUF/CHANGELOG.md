@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.18.0
+
+Fully quit and restart the game after updating (there are new files).
+
+### New
+- Every profession has its own cast bar: smithing, alchemy, cooking, tailoring, engineering, mining, herbalism, skinning, leatherworking, enchanting, first aid and fishing.
+
+### Changed
+- Rested XP is easier to tell from the XP you have.
+
 ## 0.17.1
 
 ### Fixed

@@ -1,6 +1,11 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.18.0", changes = {
+        "Fully quit and restart the game after updating (there are new files).",
+        "Every profession has its own cast bar: smithing, alchemy, cooking, tailoring, engineering, mining, herbalism, skinning, leatherworking, enchanting, first aid and fishing.",
+        "Rested XP is easier to tell from the XP you have.",
+    } },
     { version = "0.17.1", changes = {
         "Cast bar art is no longer cut off at the top and bottom, on every spell. The bar is a little taller.",
     } },
@@ -39,13 +44,5 @@ ns.NewsData = {
         "Elite, rare and boss targets get a crest and rim: gold, silver, or red iron with a skull. It can be turned off.",
         "Hover the experience bar or ring for the details, including what your finished quests would give.",
         "The Bonus XP effect shows on the player frame with the time left.",
-    } },
-    { version = "0.12.0", changes = {
-        "Fully restart the game after updating (this version adds a new file).",
-        "The options are in three tabs now (Party and raid, Unit frames, Extras), so they are not crowded.",
-        "The skin is picked from a list with a preview: point at a name to see that skin on the player frame, click to choose it.",
-        "Experience as a ring round the player's portrait (an option under Player frame): experience in purple, rested in blue, so the bars get the room the strip used.",
-        "/pb opens the options too, like /pillbox and /pbuf.",
-        "The experience strip is thicker and brighter, on a dark track, so it is easier to see.",
     } },
 }
