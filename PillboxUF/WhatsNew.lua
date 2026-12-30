@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.18.1", changes = {
+        "The XP ring round your portrait shows your XP on top of your rested XP.",
+    } },
     { version = "0.18.0", changes = {
         "Fully quit and restart the game after updating (there are new files).",
         "Every profession has its own cast bar: smithing, alchemy, cooking, tailoring, engineering, mining, herbalism, skinning, leatherworking, enchanting, first aid and fishing.",
@@ -37,12 +40,5 @@ ns.NewsData = {
     } },
     { version = "0.13.1", changes = {
         "A long name on the player or target frame no longer runs into the health number.",
-    } },
-    { version = "0.13.0", changes = {
-        "Fully restart the game after updating (this version adds new files).",
-        "Focus frame: a small frame for your focus, with its buffs and debuffs. It takes the place of the game's (untick it under Extras to get that back).",
-        "Elite, rare and boss targets get a crest and rim: gold, silver, or red iron with a skull. It can be turned off.",
-        "Hover the experience bar or ring for the details, including what your finished quests would give.",
-        "The Bonus XP effect shows on the player frame with the time left.",
     } },
 }

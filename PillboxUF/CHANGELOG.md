@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.18.1
+
+### Fixed
+- The XP ring round your portrait shows your XP on top of your rested XP.
+
 ## 0.18.0
 
 Fully quit and restart the game after updating (there are new files).

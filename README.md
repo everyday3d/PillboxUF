@@ -20,6 +20,10 @@ Melee can tick a swing timer: a bar that fills between auto attacks, with a seco
 
 Also off until you tick them: "res coming" on a dead player someone is already resurrecting, and an energy tick spark for rogues and cat druids.
 
+## New in 0.18.1
+
+- The XP ring round your portrait shows your XP on top of your rested XP.
+
 ## New in 0.18.0
 
 Every profession has its own cast bar, and rested XP is easier to tell from the XP you have.
