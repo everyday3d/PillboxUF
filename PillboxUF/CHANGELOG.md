@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.19.0
+
+Fully quit and restart the game after updating (there are new files).
+
+### New
+- Seven health bar textures: liquid glass, brushed steel, dragon scale, cracked ice, stitched leather, oak grain and molten rock. Pick one under Unit frames in the options, or /pb texture.
+- Share your setup: your layout and switches as one line of text, to copy to a friend or another character (Extras in the options, or /pb share). Undo puts yours back.
+
 ## 0.18.1
 
 ### Fixed

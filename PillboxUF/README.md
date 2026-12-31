@@ -6,6 +6,10 @@ Rather keep the game's own party and raid frames? Untick "Use Pillbox's party an
 
 Skins for the unit frames: Classic, Liquid capsule, Royal gryphon, Dragonfire, Tavern oak, Frostbound, Arcane and Glass. Pick one with the Skin button in the options.
 
+Health bar textures for every frame and square: liquid glass, brushed steel, dragon scale, cracked ice, stitched leather, oak grain and molten rock.
+
+Share your setup as one line of text, for a friend or another character (`/pillbox share`).
+
 A ready check puts a big tick or cross over each whole frame.
 
 The 3D portraits are lively: they talk, laugh and nod, roar as a fight starts, cheer when you level and lie down when dead. It can be switched off in the options.

@@ -1,6 +1,11 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.19.0", changes = {
+        "Fully quit and restart the game after updating (there are new files).",
+        "Seven health bar textures: liquid glass, brushed steel, dragon scale, cracked ice, stitched leather, oak grain and molten rock. Pick one under Unit frames in the options, or /pb texture.",
+        "Share your setup: your layout and switches as one line of text, to copy to a friend or another character (Extras in the options, or /pb share). Undo puts yours back.",
+    } },
     { version = "0.18.1", changes = {
         "The XP ring round your portrait shows your XP on top of your rested XP.",
     } },
@@ -37,8 +42,5 @@ ns.NewsData = {
     { version = "0.14.0", changes = {
         "The settings screen is rebuilt: a title band, wider spot buttons around the sample square, and switches in two columns for party and raid, unit frames and extras.",
         "Fully quit and restart the game after updating (there is a new file).",
-    } },
-    { version = "0.13.1", changes = {
-        "A long name on the player or target frame no longer runs into the health number.",
     } },
 }
