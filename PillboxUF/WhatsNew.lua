@@ -1,6 +1,9 @@
 -- What's new, shown in the What's new window. Made from CHANGELOG.md by tools\make_whatsnew.ps1: do not edit by hand.
 local ADDON, ns = ...
 ns.NewsData = {
+    { version = "0.19.1", changes = {
+        "The game no longer blocks its own commands, such as /invite and /ginvite, because of this addon.",
+    } },
     { version = "0.19.0", changes = {
         "Fully quit and restart the game after updating (there are new files).",
         "Seven health bar textures: liquid glass, brushed steel, dragon scale, cracked ice, stitched leather, oak grain and molten rock. Pick one under Unit frames in the options, or /pb texture.",
@@ -38,9 +41,5 @@ ns.NewsData = {
         "A green arrow on your portrait when your finished quests are enough to level.",
         "On your frame and the party and raid squares, Ctrl + right-click dispels and plain right-click opens the menu.",
         "Rounder corners on windows, buttons and panels, and switches where there were still tick boxes.",
-    } },
-    { version = "0.14.0", changes = {
-        "The settings screen is rebuilt: a title band, wider spot buttons around the sample square, and switches in two columns for party and raid, unit frames and extras.",
-        "Fully quit and restart the game after updating (there is a new file).",
     } },
 }

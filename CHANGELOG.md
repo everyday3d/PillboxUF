@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.19.1
+
+### Fixed
+- The game no longer blocks its own commands, such as /invite and /ginvite, because of this addon.
+
 ## 0.19.0
 
 Fully quit and restart the game after updating (there are new files).
